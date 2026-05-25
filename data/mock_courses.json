@@ -1,0 +1,322 @@
+[
+  {
+    "course_id": "MATH 115",
+    "title": "Calculus I",
+    "department": "MATH",
+    "credits": 4,
+    "description": "Limits, continuity, differentiation of algebraic and trigonometric functions, applications of the derivative, and an introduction to integration. Foundation for all higher MATH courses.",
+    "prerequisites": [],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "MATH 116",
+    "title": "Calculus II",
+    "department": "MATH",
+    "credits": 4,
+    "description": "Techniques and applications of integration, sequences and series, Taylor polynomials, differential equations, and polar coordinates.",
+    "prerequisites": ["MATH 115"],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "MATH 215",
+    "title": "Calculus III",
+    "department": "MATH",
+    "credits": 4,
+    "description": "Multivariable calculus: partial derivatives, multiple integrals, vector calculus, Green's theorem, and Stokes' theorem.",
+    "prerequisites": ["MATH 116"],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium-hard"
+  },
+  {
+    "course_id": "MATH 214",
+    "title": "Applied Linear Algebra",
+    "department": "MATH",
+    "credits": 4,
+    "description": "Systems of linear equations, matrices, vector spaces, eigenvalues, singular value decomposition, and applications to data science and engineering.",
+    "prerequisites": ["MATH 116"],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "MATH 217",
+    "title": "Linear Algebra",
+    "department": "MATH",
+    "credits": 4,
+    "description": "Abstract vector spaces, linear transformations, inner product spaces, and spectral theory. More proof-oriented and rigorous than MATH 214.",
+    "prerequisites": ["MATH 215"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "MATH 425",
+    "title": "Introduction to Probability",
+    "department": "MATH",
+    "credits": 3,
+    "description": "Probability spaces, random variables, expectation, central limit theorem, Markov chains, Poisson processes, and stochastic processes.",
+    "prerequisites": ["MATH 215"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "MATH 451",
+    "title": "Advanced Calculus I",
+    "department": "MATH",
+    "credits": 3,
+    "description": "Rigorous real analysis: sequences, limits, continuity, differentiation, Riemann integration, and the foundations of calculus.",
+    "prerequisites": ["MATH 215", "MATH 217"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "EECS 203",
+    "title": "Discrete Mathematics",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Logic, proofs, sets, functions, relations, combinatorics, graph theory, number theory, and their applications in computer science.",
+    "prerequisites": ["MATH 116"],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "EECS 280",
+    "title": "Programming and Introductory Data Structures",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Object-oriented programming in C++, recursion, linked lists, stacks, queues, and binary trees. Project-based with significant coding.",
+    "prerequisites": [],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "EECS 281",
+    "title": "Data Structures and Algorithms",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Algorithm analysis, dynamic programming, graph algorithms, sorting, heaps, hash tables, priority queues, and trees. Core CS requirement.",
+    "prerequisites": ["EECS 203", "EECS 280"],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium-hard"
+  },
+  {
+    "course_id": "EECS 370",
+    "title": "Introduction to Computer Organization",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Instruction set architectures, assembly language, memory hierarchy, caches, pipelining, and I/O systems.",
+    "prerequisites": ["EECS 280"],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "EECS 376",
+    "title": "Foundations of Computer Science",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Computability, complexity theory, formal languages, automata theory, NP-completeness, and cryptographic protocols.",
+    "prerequisites": ["EECS 203", "EECS 281"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "EECS 388",
+    "title": "Introduction to Computer Security",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Cryptography, web security, network attacks, binary exploitation, reverse engineering, and security engineering principles.",
+    "prerequisites": ["EECS 281", "EECS 370"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium-hard"
+  },
+  {
+    "course_id": "EECS 445",
+    "title": "Introduction to Machine Learning",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Supervised and unsupervised learning, neural networks, SVMs, clustering, dimensionality reduction, and optimization methods for ML.",
+    "prerequisites": ["EECS 281", "MATH 214", "MATH 217"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "EECS 482",
+    "title": "Operating Systems",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Processes, threads, synchronization, virtual memory, file systems, networking abstractions, and distributed systems design.",
+    "prerequisites": ["EECS 281", "EECS 370"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "EECS 484",
+    "title": "Database Management Systems",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Relational databases, SQL, indexing, query optimization, transactions, concurrency control, NoSQL systems, and database design.",
+    "prerequisites": ["EECS 281"],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "EECS 485",
+    "title": "Web Systems",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Full-stack web development, REST APIs, MapReduce, scalable systems, search engines, and social network architecture.",
+    "prerequisites": ["EECS 281"],
+    "terms": ["Fall", "Winter", "Summer"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "EECS 489",
+    "title": "Computer Networks",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Network protocols, TCP/IP stack, routing algorithms, congestion control, DNS, HTTP, and network security fundamentals.",
+    "prerequisites": ["EECS 281"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium-hard"
+  },
+  {
+    "course_id": "EECS 492",
+    "title": "Introduction to Artificial Intelligence",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Search algorithms, planning, knowledge representation, probabilistic reasoning, Bayesian networks, and introductory machine learning.",
+    "prerequisites": ["EECS 281", "MATH 214"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium-hard"
+  },
+  {
+    "course_id": "EECS 496",
+    "title": "Major Design Experience",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Capstone engineering design project working in interdisciplinary teams to solve open-ended real-world problems from conception to prototype.",
+    "prerequisites": ["EECS 281", "EECS 370"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "EECS 498",
+    "title": "Deep Learning for Computer Vision",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Convolutional neural networks, object detection, image segmentation, generative models (GANs, VAEs), and self-supervised learning in PyTorch.",
+    "prerequisites": ["EECS 445"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "EECS 586",
+    "title": "Design and Analysis of Algorithms",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Advanced algorithm design: divide-and-conquer, network flow, linear programming, approximation algorithms, randomized algorithms, and hardness.",
+    "prerequisites": ["EECS 376"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "STATS 412",
+    "title": "Introduction to Probability and Statistics",
+    "department": "STATS",
+    "credits": 3,
+    "description": "Probability theory, discrete and continuous random variables, distributions, hypothesis testing, regression, and statistical inference.",
+    "prerequisites": ["MATH 116"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "STATS 415",
+    "title": "Data Mining and Statistical Learning",
+    "department": "STATS",
+    "credits": 3,
+    "description": "Linear and logistic regression, decision trees, random forests, clustering, dimensionality reduction, model selection, and cross-validation.",
+    "prerequisites": ["STATS 412", "MATH 214"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium-hard"
+  },
+  {
+    "course_id": "STATS 426",
+    "title": "Introduction to Theoretical Statistics",
+    "department": "STATS",
+    "credits": 3,
+    "description": "Mathematical foundations of statistics: estimation, hypothesis testing, confidence intervals, regression theory, and Bayesian inference.",
+    "prerequisites": ["MATH 425"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "STATS 451",
+    "title": "Bayesian Data Analysis",
+    "department": "STATS",
+    "credits": 3,
+    "description": "Bayesian inference, prior and posterior distributions, MCMC methods, hierarchical models, and Stan for probabilistic programming.",
+    "prerequisites": ["STATS 426"],
+    "terms": ["Fall"],
+    "difficulty": "hard"
+  },
+  {
+    "course_id": "SI 330",
+    "title": "Data Manipulation",
+    "department": "SI",
+    "credits": 3,
+    "description": "Data wrangling, cleaning, transformation, and visualization using Python, pandas, NumPy, and real-world messy datasets.",
+    "prerequisites": [],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "easy-medium"
+  },
+  {
+    "course_id": "SI 370",
+    "title": "Data Visualization",
+    "department": "SI",
+    "credits": 3,
+    "description": "Principles of visual perception, interactive visualizations, D3.js, Vega-Lite, and communicating data-driven insights to non-technical audiences.",
+    "prerequisites": ["SI 330"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "SI 430",
+    "title": "Natural Language Processing",
+    "department": "SI",
+    "credits": 3,
+    "description": "Text preprocessing, language models, sentiment analysis, named entity recognition, topic modeling, and transformer-based NLP with HuggingFace.",
+    "prerequisites": ["SI 330", "STATS 412"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium-hard"
+  },
+  {
+    "course_id": "SI 485",
+    "title": "Introduction to Applied Machine Learning",
+    "department": "SI",
+    "credits": 3,
+    "description": "Practical machine learning using scikit-learn: feature engineering, model evaluation, ensemble methods, and end-to-end ML pipelines.",
+    "prerequisites": ["SI 330", "STATS 412"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium"
+  },
+  {
+    "course_id": "SI 539",
+    "title": "Design of Complex Websites",
+    "department": "SI",
+    "credits": 3,
+    "description": "Advanced web development with accessibility, responsive design, JavaScript frameworks, performance optimization, and inclusive UX principles.",
+    "prerequisites": [],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "easy-medium"
+  },
+  {
+    "course_id": "EECS 493",
+    "title": "User Interface Development",
+    "department": "EECS",
+    "credits": 4,
+    "description": "Human-computer interaction principles, prototyping, user research, React, and building accessible, usable web and mobile interfaces.",
+    "prerequisites": ["EECS 281"],
+    "terms": ["Fall", "Winter"],
+    "difficulty": "medium"
+  }
+]
